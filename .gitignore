@@ -1,0 +1,7 @@
+day02.ipynb
+day03.ipynb
+user.json
+
+.env
+.venv/
+__pycache__/
