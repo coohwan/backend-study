@@ -5,3 +5,5 @@ user.json
 .env
 .venv/
 __pycache__/
+
+*.db
